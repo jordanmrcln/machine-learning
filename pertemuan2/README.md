@@ -1,6 +1,6 @@
 # Tugas Visualisasi Data Menggunakan Python
 
-Nama : Nazwa Yulianti Munjana  
+Nama : Jordan Marcelino 
 Mata Kuliah : Pembelajaran Mesin
 Dataset : tips.csv  
 Library : Pandas dan Matplotlib  
@@ -38,3 +38,4 @@ Visualisasi ini menggunakan **Bar Chart** untuk menunjukkan hari dengan jumlah p
 
 Dari dua percobaan visualisasi yang dilakukan dapat disimpulkan bahwa visualisasi data membantu dalam memahami pola dalam dataset.  
 Dengan menggunakan **Pie Chart** dan **Bar Chart**, distribusi pelanggan berdasarkan **gender** dan **hari** dapat terlihat dengan lebih jelas.
+
